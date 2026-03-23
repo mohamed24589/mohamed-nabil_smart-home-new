@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Life | Smart Home Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+
+    <nav class="navbar">
+        <div class="logo"><i class="fa-solid fa-house-signal"></i> <span>Smart Life</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#installation">Installation</a></li>
+            <li><a href="#guide">How to Start</a></li>
+            <li><a href="#shipping">Shipping & Payments</a></li>
+        </ul>
+        <div class="nav-actions" style="display: flex; align-items: center; gap: 1rem;">
+            <button class="cart-btn"><i class="fa-solid fa-cart-shopping"></i><span class="cart-count">0</span></button>
+            <button class="menu-toggle" id="menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-bg" style="background-image: url('./images/hero_bg_en_1774275051195.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>The Future Starts <span class="gradient-text">In Your Home</span></h1>
+            <p>Control every corner of your house with a single tap. Discover the latest smart home systems that make your life easier and safer.</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Shop Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#installation" class="btn btn-secondary">Installation Guide</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="products" class="products-section">
+        <div class="section-title">
+            <h2>Premium <span class="gradient-text">Products</span></h2>
+            <p>Explore our extensive catalog of 50+ smart home devices</p>
+        </div>
+        
+        <div class="products-grid" id="products-grid-container">
+            <!-- Populated via JavaScript -->
+        </div>
+        
+        <div style="text-align: center; margin-top: 40px;">
+            <button id="load-more-btn" class="btn btn-primary">Load More Products <i class="fa-solid fa-rotate-right"></i></button>
+        </div>
+    </section>
+
+    <!-- INSTALLATION SECTION -->
+    <section id="installation" class="guide-section">
+        <div class="section-title">
+            <h2>Effortless <span class="gradient-text">Installation</span></h2>
+            <p>Set up your smart devices in 3 easy visual steps</p>
+        </div>
+        <div class="container">
+            <div class="install-grid">
+                <div class="install-step-card glass-panel">
+                    <img src="./images/install_step1_1774275349046.png" alt="Scan QR Code" class="install-img">
+                    <div class="step-num">01</div>
+                    <h3>Scan & Pair</h3>
+                    <p>Open the app, tap 'Add Device', and scan the QR code located on the back of the product.</p>
+                </div>
+                <div class="install-step-card glass-panel">
+                    <img src="./images/install_step2_1774275364923.png" alt="Plug it in" class="install-img">
+                    <div class="step-num">02</div>
+                    <h3>Plug It In</h3>
+                    <p>Insert the device securely into the wall outlet and check for the blue pairing light.</p>
+                </div>
+                <div class="install-step-card glass-panel">
+                    <img src="./images/install_step3_1774275383667.png" alt="Connected" class="install-img">
+                    <div class="step-num">03</div>
+                    <h3>Ready to Go</h3>
+                    <p>Once connected, you will see a success message. You can now control it anywhere.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="guide" class="guide-section" style="background: var(--bg-dark);">
+        <div class="container">
+            <div class="guide-grid">
+                <div class="guide-image">
+                    <img src="./images/smart_hub_en_1774275118187.png" alt="Smart Dashboard">
+                    <div class="glow-effect"></div>
+                </div>
+                <div class="guide-text">
+                    <h2>Convert Your Home to <span class="gradient-text">Smart</span></h2>
+                    <div class="steps-container">
+                        <div class="step">
+                            <div class="step-icon"><i class="fa-solid fa-wifi"></i></div>
+                            <div class="step-details">
+                                <h3>1. Establish a Reliable Network</h3>
+                                <p>A smart home requires wide Wi-Fi coverage to operate all devices seamlessly.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-icon"><i class="fa-solid fa-microchip"></i></div>
+                            <div class="step-details">
+                                <h3>2. Choose a Command System</h3>
+                                <p>Pick a central hub like Apple HomeKit, Google Home, or Amazon Alexa to unify your home.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                            <div class="step-details">
+                                <h3>3. Start With Basics</h3>
+                                <p>Begin by swapping out lights and smart plugs, then scale up by adding security and audio devices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="shipping" class="features-section">
+        <div class="section-title">
+            <h2>Global Shipping & <span class="gradient-text">Flexible Payments</span></h2>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card glass-panel">
+                <div class="f-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                <h3>Worldwide Shipping</h3>
+                <p>We partner with top global couriers (DHL, FedEx, Aramex) to ensure precise and fast delivery anywhere.</p>
+            </div>
+            <div class="feature-card glass-panel">
+                <div class="f-icon"><i class="fa-solid fa-credit-card"></i></div>
+                <h3>Various Payment Methods</h3>
+                <p>Secure checkout via Credit Cards (Visa, MasterCard), e-Wallets, PayPal, and even Cryptocurrencies.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <div class="logo"><i class="fa-solid fa-house-signal"></i> <span>Smart Life</span></div>
+                <p>Making your home think for you.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Smart Life. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
